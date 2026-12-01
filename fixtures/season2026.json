@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "synced_at": "2026-11-30T09:53:40.157635798Z",
+  "synced_at": "2026-12-01T16:08:05.697883813Z",
   "rounds": [
     {
       "round": 1,
@@ -3902,7 +3902,7 @@
         "Qualifying": "2026-11-28T18:00:00Z",
         "Race": "2026-11-29T16:00:00Z"
       },
-      "points_seen_at": "2026-11-30T00:18:20.134253051Z",
+      "points_seen_at": "2026-12-01T16:07:54.607501457Z",
       "quali": {
         "ALB": 18,
         "ALO": 19,
@@ -21264,10 +21264,10 @@
           "price": 18.9,
           "old_price": 18.3,
           "ownership": 33.0,
-          "points": 19.0,
+          "points": 29.0,
           "quali_pts": 14.0,
           "sprint_pts": 0.0,
-          "race_pts": 5.0,
+          "race_pts": 15.0,
           "stats": {
             "fastest_lap_pts": 10.0,
             "dotd_pts": 0.0,
@@ -21276,7 +21276,7 @@
             "total_position_pts": 169.0,
             "total_position_gained_lost": 94.0,
             "total_dnf_dq_pts": -130.0,
-            "value_for_money": 1.6,
+            "value_for_money": 1.62,
             "top10_race_position_pts": 108.0,
             "top8_sprint_position_pts": 8.0
           }
@@ -21299,7 +21299,7 @@
             "total_position_pts": 169.0,
             "total_position_gained_lost": 94.0,
             "total_dnf_dq_pts": -130.0,
-            "value_for_money": 1.57,
+            "value_for_money": 1.6,
             "top10_race_position_pts": 108.0,
             "top8_sprint_position_pts": 8.0
           }
