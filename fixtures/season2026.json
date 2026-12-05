@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "synced_at": "2026-12-01T16:08:05.697883813Z",
+  "synced_at": "2026-12-05T09:06:44.761483241Z",
   "rounds": [
     {
       "round": 1,
@@ -14279,7 +14279,7 @@
           "active": true,
           "price": 29.7,
           "old_price": 29.4,
-          "ownership": 21.0,
+          "ownership": 22.0,
           "points": 0.0,
           "quali_pts": 0.0,
           "sprint_pts": 0.0,
