@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "synced_at": "2026-12-06T17:11:43.066814195Z",
+  "synced_at": "2026-12-07T21:57:03.176292286Z",
   "rounds": [
     {
       "round": 1,
@@ -4047,7 +4047,7 @@
       "circuit_id": "yas_marina",
       "date": "2026-12-06",
       "has_sprint": false,
-      "has_results": false,
+      "has_results": true,
       "sessions": {
         "FP1": "2026-12-04T09:30:00Z",
         "FP2": "2026-12-04T13:00:00Z",
@@ -4055,6 +4055,7 @@
         "Qualifying": "2026-12-05T14:00:00Z",
         "Race": "2026-12-06T13:00:00Z"
       },
+      "points_seen_at": "2026-12-07T21:56:56.302992765Z",
       "quali": {
         "ALB": 17,
         "ALO": 19,
@@ -4079,29 +4080,118 @@
         "STR": 20,
         "VER": 4
       },
-      "grid": {
-        "ALB": 17,
-        "ALO": 19,
-        "ANT": 2,
-        "BEA": 14,
-        "BOR": 16,
-        "BOT": 21,
-        "CAM": 18,
-        "COL": 13,
-        "GAS": 11,
-        "HAD": 1,
-        "HAM": 6,
-        "HUL": 12,
-        "LAW": 10,
-        "LEC": 8,
-        "LIN": 9,
-        "NOR": 7,
-        "PER": 22,
-        "PIA": 5,
-        "RUS": 3,
-        "SAI": 15,
-        "STR": 20,
-        "VER": 4
+      "race": {
+        "ALB": {
+          "grid": 17,
+          "pos": 17,
+          "dnf": false
+        },
+        "ALO": {
+          "grid": 19,
+          "pos": 16,
+          "dnf": false
+        },
+        "ANT": {
+          "grid": 2,
+          "pos": 3,
+          "dnf": false
+        },
+        "BEA": {
+          "grid": 14,
+          "pos": 10,
+          "dnf": false
+        },
+        "BOR": {
+          "grid": 16,
+          "pos": 20,
+          "dnf": true
+        },
+        "BOT": {
+          "grid": 21,
+          "pos": 21,
+          "dnf": true
+        },
+        "CAM": {
+          "grid": 18,
+          "pos": 15,
+          "dnf": false
+        },
+        "COL": {
+          "grid": 13,
+          "pos": 11,
+          "dnf": false
+        },
+        "GAS": {
+          "grid": 11,
+          "pos": 9,
+          "dnf": false
+        },
+        "HAD": {
+          "grid": 1,
+          "pos": 8,
+          "dnf": false
+        },
+        "HAM": {
+          "grid": 6,
+          "pos": 6,
+          "dnf": false
+        },
+        "HUL": {
+          "grid": 12,
+          "pos": 12,
+          "dnf": false
+        },
+        "LAW": {
+          "grid": 10,
+          "pos": 13,
+          "dnf": false
+        },
+        "LEC": {
+          "grid": 8,
+          "pos": 7,
+          "dnf": false
+        },
+        "LIN": {
+          "grid": 9,
+          "pos": 22,
+          "dnf": true
+        },
+        "NOR": {
+          "grid": 7,
+          "pos": 5,
+          "dnf": false
+        },
+        "PER": {
+          "grid": 22,
+          "pos": 19,
+          "dnf": false
+        },
+        "PIA": {
+          "grid": 5,
+          "pos": 2,
+          "dnf": false
+        },
+        "RUS": {
+          "grid": 3,
+          "pos": 4,
+          "dnf": false
+        },
+        "SAI": {
+          "grid": 15,
+          "pos": 14,
+          "dnf": false
+        },
+        "STR": {
+          "grid": 20,
+          "pos": 18,
+          "dnf": false
+        },
+        "VER": {
+          "grid": 4,
+          "pos": 1,
+          "dnf": false,
+          "fastest_lap": true
+        }
       }
     }
   ],
@@ -4626,19 +4716,19 @@
           "price": 9.6,
           "old_price": 9.0,
           "ownership": 21.0,
-          "points": 4.0,
+          "points": 7.0,
           "quali_pts": 0.0,
           "sprint_pts": 0.0,
-          "race_pts": 4.0,
+          "race_pts": 7.0,
           "stats": {
             "fastest_lap_pts": 0.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 124.0,
+            "overtaking_pts": 127.0,
             "q3_finishes_pts": 35.0,
             "total_position_pts": 89.0,
             "total_position_gained_lost": 3.0,
             "total_dnf_dq_pts": -40.0,
-            "value_for_money": 0.8,
+            "value_for_money": 0.81,
             "top10_race_position_pts": 52.0,
             "top8_sprint_position_pts": 2.0
           }
@@ -5165,19 +5255,19 @@
           "price": 8.2,
           "old_price": 7.6,
           "ownership": 20.0,
-          "points": 2.0,
+          "points": 8.0,
           "quali_pts": 0.0,
           "sprint_pts": 0.0,
-          "race_pts": 2.0,
+          "race_pts": 8.0,
           "stats": {
             "fastest_lap_pts": 0.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 128.0,
+            "overtaking_pts": 134.0,
             "q3_finishes_pts": 11.0,
             "total_position_pts": 46.0,
             "total_position_gained_lost": 38.0,
             "total_dnf_dq_pts": -70.0,
-            "value_for_money": 0.75,
+            "value_for_money": 0.78,
             "top10_race_position_pts": 35.0,
             "top8_sprint_position_pts": 0.0
           }
@@ -5704,19 +5794,19 @@
           "price": 3.6,
           "old_price": 4.2,
           "ownership": 10.0,
-          "points": 3.0,
+          "points": 9.0,
           "quali_pts": 0.0,
           "sprint_pts": 0.0,
-          "race_pts": 3.0,
+          "race_pts": 9.0,
           "stats": {
             "fastest_lap_pts": 0.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 132.0,
+            "overtaking_pts": 138.0,
             "q3_finishes_pts": 2.0,
             "total_position_pts": 9.0,
             "total_position_gained_lost": 52.0,
             "total_dnf_dq_pts": -170.0,
-            "value_for_money": 0.28,
+            "value_for_money": 0.35,
             "top10_race_position_pts": 7.0,
             "top8_sprint_position_pts": 0.0
           }
@@ -6243,19 +6333,19 @@
           "price": 3.0,
           "old_price": 3.0,
           "ownership": 4.0,
-          "points": 2.0,
+          "points": 7.0,
           "quali_pts": 0.0,
           "sprint_pts": 0.0,
-          "race_pts": 2.0,
+          "race_pts": 7.0,
           "stats": {
             "fastest_lap_pts": 0.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 101.0,
+            "overtaking_pts": 106.0,
             "q3_finishes_pts": 0.0,
             "total_position_pts": 0.0,
             "total_position_gained_lost": 40.0,
             "total_dnf_dq_pts": -320.0,
-            "value_for_money": -2.59,
+            "value_for_money": -2.52,
             "top10_race_position_pts": 0.0,
             "top8_sprint_position_pts": 0.0
           }
@@ -6782,19 +6872,19 @@
           "price": 7.2,
           "old_price": 7.0,
           "ownership": 33.0,
-          "points": 0.0,
+          "points": 4.0,
           "quali_pts": 0.0,
           "sprint_pts": 0.0,
-          "race_pts": 0.0,
+          "race_pts": 4.0,
           "stats": {
             "fastest_lap_pts": 0.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 141.0,
+            "overtaking_pts": 145.0,
             "q3_finishes_pts": 10.0,
             "total_position_pts": 24.0,
             "total_position_gained_lost": 15.0,
             "total_dnf_dq_pts": -110.0,
-            "value_for_money": 0.42,
+            "value_for_money": 0.45,
             "top10_race_position_pts": 12.0,
             "top8_sprint_position_pts": 2.0
           }
@@ -7321,19 +7411,19 @@
           "price": 7.6,
           "old_price": 7.0,
           "ownership": 33.0,
-          "points": -20.0,
+          "points": -13.0,
           "quali_pts": 0.0,
           "sprint_pts": 0.0,
-          "race_pts": -20.0,
+          "race_pts": -13.0,
           "stats": {
             "fastest_lap_pts": 0.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 135.0,
+            "overtaking_pts": 142.0,
             "q3_finishes_pts": 8.0,
             "total_position_pts": 23.0,
             "total_position_gained_lost": 27.0,
             "total_dnf_dq_pts": -80.0,
-            "value_for_money": 0.6,
+            "value_for_money": 0.64,
             "top10_race_position_pts": 15.0,
             "top8_sprint_position_pts": 0.0
           }
@@ -7860,19 +7950,19 @@
           "price": 3.0,
           "old_price": 3.0,
           "ownership": 21.0,
-          "points": 3.0,
+          "points": 6.0,
           "quali_pts": 0.0,
           "sprint_pts": 0.0,
-          "race_pts": 3.0,
+          "race_pts": 6.0,
           "stats": {
             "fastest_lap_pts": 0.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 110.0,
+            "overtaking_pts": 113.0,
             "q3_finishes_pts": 0.0,
             "total_position_pts": 0.0,
             "total_position_gained_lost": 55.0,
             "total_dnf_dq_pts": -130.0,
-            "value_for_money": 0.51,
+            "value_for_money": 0.55,
             "top10_race_position_pts": 0.0,
             "top8_sprint_position_pts": 0.0
           }
@@ -8399,19 +8489,19 @@
           "price": 3.0,
           "old_price": 3.0,
           "ownership": 19.0,
-          "points": -20.0,
+          "points": -18.0,
           "quali_pts": 0.0,
           "sprint_pts": 0.0,
-          "race_pts": -20.0,
+          "race_pts": -18.0,
           "stats": {
             "fastest_lap_pts": 0.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 68.0,
+            "overtaking_pts": 70.0,
             "q3_finishes_pts": 0.0,
             "total_position_pts": 0.0,
             "total_position_gained_lost": 21.0,
             "total_dnf_dq_pts": -240.0,
-            "value_for_money": -2.19,
+            "value_for_money": -2.16,
             "top10_race_position_pts": 0.0,
             "top8_sprint_position_pts": 0.0
           }
@@ -8938,14 +9028,14 @@
           "price": 24.8,
           "old_price": 24.9,
           "ownership": 25.0,
-          "points": 10.0,
+          "points": 11.0,
           "quali_pts": 3.0,
           "sprint_pts": 0.0,
-          "race_pts": 7.0,
+          "race_pts": 8.0,
           "stats": {
             "fastest_lap_pts": 45.0,
             "dotd_pts": 30.0,
-            "overtaking_pts": 118.0,
+            "overtaking_pts": 119.0,
             "q3_finishes_pts": 143.0,
             "total_position_pts": 405.0,
             "total_position_gained_lost": 5.0,
@@ -9477,19 +9567,19 @@
           "price": 25.5,
           "old_price": 25.4,
           "ownership": 18.0,
-          "points": 13.0,
+          "points": 19.0,
           "quali_pts": 5.0,
           "sprint_pts": 0.0,
-          "race_pts": 8.0,
+          "race_pts": 14.0,
           "stats": {
             "fastest_lap_pts": 25.0,
             "dotd_pts": 20.0,
-            "overtaking_pts": 138.0,
+            "overtaking_pts": 144.0,
             "q3_finishes_pts": 139.0,
             "total_position_pts": 422.0,
             "total_position_gained_lost": 23.0,
             "total_dnf_dq_pts": -20.0,
-            "value_for_money": 1.04,
+            "value_for_money": 1.05,
             "top10_race_position_pts": 256.0,
             "top8_sprint_position_pts": 27.0
           }
@@ -10016,19 +10106,19 @@
           "price": 5.0,
           "old_price": 4.4,
           "ownership": 52.0,
-          "points": 5.0,
+          "points": 11.0,
           "quali_pts": 0.0,
           "sprint_pts": 0.0,
-          "race_pts": 5.0,
+          "race_pts": 11.0,
           "stats": {
             "fastest_lap_pts": 0.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 137.0,
+            "overtaking_pts": 143.0,
             "q3_finishes_pts": 4.0,
             "total_position_pts": 28.0,
             "total_position_gained_lost": 33.0,
             "total_dnf_dq_pts": -110.0,
-            "value_for_money": 0.77,
+            "value_for_money": 0.82,
             "top10_race_position_pts": 20.0,
             "top8_sprint_position_pts": 4.0
           }
@@ -11094,20 +11184,20 @@
           "price": 26.6,
           "old_price": 26.3,
           "ownership": 9.0,
-          "points": 19.0,
+          "points": 21.0,
           "quali_pts": 4.0,
           "sprint_pts": 0.0,
-          "race_pts": 15.0,
+          "race_pts": 17.0,
           "stats": {
             "fastest_lap_pts": 30.0,
             "dotd_pts": 10.0,
-            "overtaking_pts": 113.0,
+            "overtaking_pts": 118.0,
             "q3_finishes_pts": 145.0,
-            "total_position_pts": 431.0,
-            "total_position_gained_lost": 15.0,
+            "total_position_pts": 429.0,
+            "total_position_gained_lost": 14.0,
             "total_dnf_dq_pts": -80.0,
             "value_for_money": 0.85,
-            "top10_race_position_pts": 253.0,
+            "top10_race_position_pts": 251.0,
             "top8_sprint_position_pts": 33.0
           }
         }
@@ -11633,19 +11723,19 @@
           "price": 23.1,
           "old_price": 22.8,
           "ownership": 9.0,
-          "points": 27.0,
+          "points": 28.0,
           "quali_pts": 6.0,
           "sprint_pts": 0.0,
-          "race_pts": 21.0,
+          "race_pts": 22.0,
           "stats": {
             "fastest_lap_pts": 0.0,
             "dotd_pts": 20.0,
-            "overtaking_pts": 147.0,
+            "overtaking_pts": 148.0,
             "q3_finishes_pts": 112.0,
             "total_position_pts": 312.0,
             "total_position_gained_lost": 3.0,
             "total_dnf_dq_pts": -60.0,
-            "value_for_money": 0.79,
+            "value_for_money": 0.8,
             "top10_race_position_pts": 179.0,
             "top8_sprint_position_pts": 21.0
           }
@@ -12172,20 +12262,20 @@
           "price": 27.2,
           "old_price": 27.1,
           "ownership": 21.0,
-          "points": 16.0,
+          "points": 22.0,
           "quali_pts": 8.0,
           "sprint_pts": 0.0,
-          "race_pts": 8.0,
+          "race_pts": 14.0,
           "stats": {
             "fastest_lap_pts": 20.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 128.0,
+            "overtaking_pts": 131.0,
             "q3_finishes_pts": 177.0,
-            "total_position_pts": 469.0,
-            "total_position_gained_lost": -20.0,
+            "total_position_pts": 471.0,
+            "total_position_gained_lost": -19.0,
             "total_dnf_dq_pts": -50.0,
-            "value_for_money": 0.87,
-            "top10_race_position_pts": 258.0,
+            "value_for_money": 0.88,
+            "top10_race_position_pts": 260.0,
             "top8_sprint_position_pts": 34.0
           }
         }
@@ -12711,19 +12801,19 @@
           "price": 28.0,
           "old_price": 27.7,
           "ownership": 37.0,
-          "points": 23.0,
+          "points": 29.0,
           "quali_pts": 9.0,
           "sprint_pts": 0.0,
-          "race_pts": 14.0,
+          "race_pts": 20.0,
           "stats": {
             "fastest_lap_pts": 100.0,
             "dotd_pts": 30.0,
-            "overtaking_pts": 115.0,
+            "overtaking_pts": 121.0,
             "q3_finishes_pts": 187.0,
             "total_position_pts": 629.0,
             "total_position_gained_lost": 9.0,
             "total_dnf_dq_pts": 0.0,
-            "value_for_money": 1.37,
+            "value_for_money": 1.38,
             "top10_race_position_pts": 411.0,
             "top8_sprint_position_pts": 31.0
           }
@@ -13250,19 +13340,19 @@
           "price": 12.1,
           "old_price": 12.3,
           "ownership": 29.0,
-          "points": -2.0,
+          "points": 6.0,
           "quali_pts": 1.0,
           "sprint_pts": 0.0,
-          "race_pts": -3.0,
+          "race_pts": 5.0,
           "stats": {
             "fastest_lap_pts": 10.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 95.0,
+            "overtaking_pts": 103.0,
             "q3_finishes_pts": 24.0,
             "total_position_pts": 101.0,
             "total_position_gained_lost": 45.0,
             "total_dnf_dq_pts": -25.0,
-            "value_for_money": 0.93,
+            "value_for_money": 0.97,
             "top10_race_position_pts": 70.0,
             "top8_sprint_position_pts": 7.0
           }
@@ -14328,19 +14418,19 @@
           "price": 29.7,
           "old_price": 29.4,
           "ownership": 22.0,
-          "points": 55.0,
+          "points": 65.0,
           "quali_pts": 7.0,
           "sprint_pts": 0.0,
-          "race_pts": 48.0,
+          "race_pts": 58.0,
           "stats": {
             "fastest_lap_pts": 30.0,
             "dotd_pts": 120.0,
-            "overtaking_pts": 164.0,
+            "overtaking_pts": 174.0,
             "q3_finishes_pts": 133.0,
             "total_position_pts": 474.0,
             "total_position_gained_lost": 41.0,
             "total_dnf_dq_pts": -65.0,
-            "value_for_money": 1.12,
+            "value_for_money": 1.13,
             "top10_race_position_pts": 321.0,
             "top8_sprint_position_pts": 20.0
           }
@@ -14867,19 +14957,19 @@
           "price": 16.9,
           "old_price": 16.7,
           "ownership": 29.0,
-          "points": 7.0,
+          "points": 8.0,
           "quali_pts": 10.0,
           "sprint_pts": 0.0,
-          "race_pts": -3.0,
+          "race_pts": -2.0,
           "stats": {
             "fastest_lap_pts": 0.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 128.0,
+            "overtaking_pts": 129.0,
             "q3_finishes_pts": 94.0,
             "total_position_pts": 224.0,
             "total_position_gained_lost": -4.0,
             "total_dnf_dq_pts": -60.0,
-            "value_for_money": 0.85,
+            "value_for_money": 0.86,
             "top10_race_position_pts": 130.0,
             "top8_sprint_position_pts": 0.0
           }
@@ -15406,19 +15496,19 @@
           "price": 8.6,
           "old_price": 8.4,
           "ownership": 22.0,
-          "points": 1.0,
+          "points": 6.0,
           "quali_pts": 0.0,
           "sprint_pts": 0.0,
-          "race_pts": 1.0,
+          "race_pts": 6.0,
           "stats": {
             "fastest_lap_pts": 0.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 141.0,
+            "overtaking_pts": 146.0,
             "q3_finishes_pts": 2.0,
             "total_position_pts": 13.0,
             "total_position_gained_lost": 48.0,
             "total_dnf_dq_pts": -45.0,
-            "value_for_money": 0.79,
+            "value_for_money": 0.82,
             "top10_race_position_pts": 11.0,
             "top8_sprint_position_pts": 0.0
           }
@@ -15945,19 +16035,19 @@
           "price": 3.2,
           "old_price": 3.8,
           "ownership": 11.0,
-          "points": 0.0,
+          "points": 4.0,
           "quali_pts": 0.0,
           "sprint_pts": 0.0,
-          "race_pts": 0.0,
+          "race_pts": 4.0,
           "stats": {
             "fastest_lap_pts": 0.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 113.0,
+            "overtaking_pts": 117.0,
             "q3_finishes_pts": 1.0,
             "total_position_pts": 6.0,
             "total_position_gained_lost": 24.0,
             "total_dnf_dq_pts": -150.0,
-            "value_for_money": -0.1,
+            "value_for_money": -0.04,
             "top10_race_position_pts": 5.0,
             "top8_sprint_position_pts": 0.0
           }
@@ -16484,20 +16574,20 @@
           "price": 34.0,
           "old_price": 34.0,
           "ownership": 36.0,
-          "points": 49.0,
+          "points": 71.0,
           "quali_pts": 27.0,
           "sprint_pts": 0.0,
-          "race_pts": 22.0,
+          "race_pts": 44.0,
           "stats": {
             "fastest_lap_pts": 120.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 243.0,
+            "overtaking_pts": 252.0,
             "q3_finishes_pts": 364.0,
-            "total_position_pts": 1098.0,
-            "total_position_gained_lost": -11.0,
+            "total_position_pts": 1100.0,
+            "total_position_gained_lost": -10.0,
             "total_dnf_dq_pts": -50.0,
-            "value_for_money": 2.27,
-            "top10_race_position_pts": 669.0,
+            "value_for_money": 2.3,
+            "top10_race_position_pts": 671.0,
             "top8_sprint_position_pts": 65.0
           }
         }
@@ -17023,20 +17113,20 @@
           "price": 33.9,
           "old_price": 33.6,
           "ownership": 10.0,
-          "points": 56.0,
+          "points": 69.0,
           "quali_pts": 20.0,
           "sprint_pts": 0.0,
-          "race_pts": 36.0,
+          "race_pts": 49.0,
           "stats": {
             "fastest_lap_pts": 30.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 260.0,
+            "overtaking_pts": 266.0,
             "q3_finishes_pts": 257.0,
-            "total_position_pts": 743.0,
-            "total_position_gained_lost": 18.0,
+            "total_position_pts": 741.0,
+            "total_position_gained_lost": 17.0,
             "total_dnf_dq_pts": -140.0,
-            "value_for_money": 1.56,
-            "top10_race_position_pts": 432.0,
+            "value_for_money": 1.58,
+            "top10_race_position_pts": 430.0,
             "top8_sprint_position_pts": 54.0
           }
         }
@@ -17562,19 +17652,19 @@
           "price": 34.0,
           "old_price": 33.9,
           "ownership": 9.0,
-          "points": 62.0,
+          "points": 78.0,
           "quali_pts": 27.0,
           "sprint_pts": 0.0,
-          "race_pts": 35.0,
+          "race_pts": 51.0,
           "stats": {
             "fastest_lap_pts": 30.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 314.0,
+            "overtaking_pts": 325.0,
             "q3_finishes_pts": 233.0,
             "total_position_pts": 718.0,
             "total_position_gained_lost": 48.0,
             "total_dnf_dq_pts": -130.0,
-            "value_for_money": 1.65,
+            "value_for_money": 1.67,
             "top10_race_position_pts": 465.0,
             "top8_sprint_position_pts": 20.0
           }
@@ -18101,19 +18191,19 @@
           "price": 29.7,
           "old_price": 29.4,
           "ownership": 39.0,
-          "points": 33.0,
+          "points": 50.0,
           "quali_pts": 18.0,
           "sprint_pts": 0.0,
-          "race_pts": 15.0,
+          "race_pts": 32.0,
           "stats": {
             "fastest_lap_pts": 70.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 256.0,
+            "overtaking_pts": 263.0,
             "q3_finishes_pts": 282.0,
             "total_position_pts": 827.0,
             "total_position_gained_lost": 28.0,
             "total_dnf_dq_pts": -60.0,
-            "value_for_money": 2.11,
+            "value_for_money": 2.14,
             "top10_race_position_pts": 484.0,
             "top8_sprint_position_pts": 61.0
           }
@@ -18640,19 +18730,19 @@
           "price": 18.8,
           "old_price": 18.2,
           "ownership": 7.0,
-          "points": 9.0,
+          "points": 23.0,
           "quali_pts": 3.0,
           "sprint_pts": 0.0,
-          "race_pts": 6.0,
+          "race_pts": 20.0,
           "stats": {
             "fastest_lap_pts": 0.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 252.0,
+            "overtaking_pts": 261.0,
             "q3_finishes_pts": 46.0,
             "total_position_pts": 135.0,
             "total_position_gained_lost": 41.0,
             "total_dnf_dq_pts": -110.0,
-            "value_for_money": 1.1,
+            "value_for_money": 1.13,
             "top10_race_position_pts": 87.0,
             "top8_sprint_position_pts": 2.0
           }
@@ -19179,19 +19269,19 @@
           "price": 13.2,
           "old_price": 13.8,
           "ownership": 9.0,
-          "points": 2.0,
+          "points": 36.0,
           "quali_pts": 1.0,
           "sprint_pts": 0.0,
-          "race_pts": 1.0,
+          "race_pts": 35.0,
           "stats": {
             "fastest_lap_pts": 0.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 254.0,
+            "overtaking_pts": 263.0,
             "q3_finishes_pts": 3.0,
             "total_position_pts": 19.0,
             "total_position_gained_lost": 72.0,
             "total_dnf_dq_pts": -195.0,
-            "value_for_money": 0.86,
+            "value_for_money": 0.97,
             "top10_race_position_pts": 16.0,
             "top8_sprint_position_pts": 0.0
           }
@@ -19718,19 +19808,19 @@
           "price": 3.0,
           "old_price": 3.3,
           "ownership": 4.0,
-          "points": 4.0,
+          "points": 20.0,
           "quali_pts": -1.0,
           "sprint_pts": 0.0,
-          "race_pts": 5.0,
+          "race_pts": 21.0,
           "stats": {
             "fastest_lap_pts": 0.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 233.0,
+            "overtaking_pts": 244.0,
             "q3_finishes_pts": 2.0,
             "total_position_pts": 9.0,
             "total_position_gained_lost": 92.0,
             "total_dnf_dq_pts": -490.0,
-            "value_for_money": -1.54,
+            "value_for_money": -1.3,
             "top10_race_position_pts": 7.0,
             "top8_sprint_position_pts": 0.0
           }
@@ -20257,19 +20347,19 @@
           "price": 11.8,
           "old_price": 12.0,
           "ownership": 23.0,
-          "points": 9.0,
+          "points": 24.0,
           "quali_pts": 1.0,
           "sprint_pts": 0.0,
-          "race_pts": 8.0,
+          "race_pts": 23.0,
           "stats": {
             "fastest_lap_pts": 0.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 293.0,
+            "overtaking_pts": 306.0,
             "q3_finishes_pts": 4.0,
             "total_position_pts": 36.0,
             "total_position_gained_lost": 79.0,
             "total_dnf_dq_pts": -130.0,
-            "value_for_money": 1.25,
+            "value_for_money": 1.3,
             "top10_race_position_pts": 28.0,
             "top8_sprint_position_pts": 4.0
           }
@@ -20796,19 +20886,19 @@
           "price": 13.4,
           "old_price": 12.8,
           "ownership": 21.0,
-          "points": -17.0,
+          "points": -4.0,
           "quali_pts": 3.0,
           "sprint_pts": 0.0,
-          "race_pts": -20.0,
+          "race_pts": -7.0,
           "stats": {
             "fastest_lap_pts": 0.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 276.0,
+            "overtaking_pts": 287.0,
             "q3_finishes_pts": 18.0,
             "total_position_pts": 47.0,
             "total_position_gained_lost": 42.0,
             "total_dnf_dq_pts": -200.0,
-            "value_for_money": 1.18,
+            "value_for_money": 1.23,
             "top10_race_position_pts": 27.0,
             "top8_sprint_position_pts": 2.0
           }
@@ -21335,19 +21425,19 @@
           "price": 19.2,
           "old_price": 18.9,
           "ownership": 33.0,
-          "points": -10.0,
+          "points": 8.0,
           "quali_pts": 13.0,
           "sprint_pts": 0.0,
-          "race_pts": -23.0,
+          "race_pts": -5.0,
           "stats": {
             "fastest_lap_pts": 10.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 231.0,
+            "overtaking_pts": 239.0,
             "q3_finishes_pts": 56.0,
             "total_position_pts": 172.0,
             "total_position_gained_lost": 91.0,
             "total_dnf_dq_pts": -150.0,
-            "value_for_money": 1.5,
+            "value_for_money": 1.54,
             "top10_race_position_pts": 108.0,
             "top8_sprint_position_pts": 8.0
           }
@@ -21874,19 +21964,19 @@
           "price": 3.0,
           "old_price": 3.0,
           "ownership": 9.0,
-          "points": -18.0,
+          "points": -11.0,
           "quali_pts": -1.0,
           "sprint_pts": 0.0,
-          "race_pts": -17.0,
+          "race_pts": -10.0,
           "stats": {
             "fastest_lap_pts": 0.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 178.0,
+            "overtaking_pts": 183.0,
             "q3_finishes_pts": 0.0,
             "total_position_pts": 0.0,
             "total_position_gained_lost": 76.0,
             "total_dnf_dq_pts": -370.0,
-            "value_for_money": -1.75,
+            "value_for_money": -1.65,
             "top10_race_position_pts": 0.0,
             "top8_sprint_position_pts": 0.0
           }
@@ -22673,19 +22763,19 @@
           "price": 4.2,
           "old_price": 4.8,
           "ownership": 1.0,
-          "points": 3.0,
+          "points": 10.0,
           "quali_pts": 0.0,
           "sprint_pts": 0.0,
-          "race_pts": 3.0,
+          "race_pts": 10.0,
           "stats": {
             "fastest_lap_pts": 0.0,
             "dotd_pts": 0.0,
-            "overtaking_pts": 11.0,
+            "overtaking_pts": 18.0,
             "q3_finishes_pts": 0.0,
             "total_position_pts": 0.0,
             "total_position_gained_lost": -5.0,
             "total_dnf_dq_pts": 0.0,
-            "value_for_money": 0.36,
+            "value_for_money": 0.77,
             "top10_race_position_pts": 0.0,
             "top8_sprint_position_pts": 0.0
           }
